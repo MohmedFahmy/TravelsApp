@@ -1,16 +1,29 @@
-# travels_app
+# TravelsApp
 
-A new Flutter project.
+A Flutter app for browsing trips: a categories screen, the trips inside a category, a filter screen, a favourites list and a detail screen per trip. The data is written into the app, so it runs with no backend.
 
-## Getting Started
+> The code lives on the `master` branch. `main` only holds this README.
 
-This project is a starting point for a Flutter application.
+## What's in it
 
-A few resources to get you started if this is your first Flutter project:
+- **Categories screen** with a grid of trip categories.
+- **Trips per category**, each row with its picture, title and price.
+- **Filter screen** to narrow the trips.
+- **Favourites screen**: trips are added and removed from the app's top-level state, so the choice survives navigation within the session.
+- **Trip details** screen for a single trip.
+- **Drawer** to move between the screens.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## How it's built
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- `lib/app_data.dart` holds the categories and the trips, and `lib/models/` the two models (`Category`, `Trip`).
+- Widgets are in `lib/widget/` and the screens in `lib/screans/`, with the favourites list kept in the `State` of the root widget.
+- Plain Flutter, no state management package.
+
+## Run it
+
+```bash
+flutter pub get
+flutter run
+```
+
+The `Screenshot*.png` files and the screen recording in the root show the app running.
